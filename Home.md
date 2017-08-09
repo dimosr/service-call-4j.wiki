@@ -1,4 +1,4 @@
-Service-Call-4j is a library, providing resiliency capabilities over RPCs (Remote Procedure Calls) in a declarative way. The resiliency capabilities provided by the library are the following:
+**ServiceCall4j** is a library, providing resiliency capabilities over RPCs (Remote Procedure Calls) in a declarative way. The resiliency capabilities provided by the library are the following:
 * Caching
 * Monitoring
 * Retrying
