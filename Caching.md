@@ -2,6 +2,9 @@ Use **ServiceCall4j** to cache requests made to a service, reducing your latency
 * either use your custom cache (which can be a local or remote/distributed one)
 * use the already-integrated Guava cache
 
+ServiceCall4j will automatically query/populate the cache on every request for you. More specifically:
+* before every request to the service, it will query the cache and return the cached result, if found, instead of calling the service.
+* after every request to the service, it will put the result to the cache.
 ## Guava Cache
 If you prefer to use a Guava cache, the only things you will need are:
 * the maximum number of entries the cache should have
@@ -33,7 +36,4 @@ ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(e
                 .withCache(yourCache)
                 .build()
 ```
-Note that ServiceCall4j will operate in the following way:
-* it will perform a synchronous `get(key)` to the cache before every request to the service.
-* it will perform a synchronous `put(key,value)` after every request to the service.
-As a result, have in mind that any latency imposed by your cache (e.g. if your cache is a distributed/remote one) will be added on top of the service's latency.
+Note all the operations on the cache are performed in a synchronous way. As a result, any latency imposed by your custom cache (e.g. if your cache is a distributed/remote one) will be added on top of the service's latency. If you want to avoid that, you can make sure that your cache's `put()` operation is asynchronous.
