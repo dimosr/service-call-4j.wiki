@@ -8,7 +8,7 @@
 
 # Installation
 
-Service-Call-4j is published through Maven Central and is available as a Maven/Gradle dependency. You can install it using the following code:
+ServiceCall4j is published through Maven Central and is available as a Maven/Gradle dependency. You can install it using the following code:
 * Maven
 ```xml
 <dependency>
@@ -23,7 +23,7 @@ compile 'com.github.dimosr:ServiceCall4j:1.0.0'
 ```
 
 # Getting Started
-1. To decorate one of your RPCs with Service-Call-4j capabilities, you will first have to make sure that the RPC is compliant with the `ServiceCall` interface provided by the library. If it does not, you can simply do so by creating a simple wrapper over it. The `ServiceCall` interface is the following:
+1. To decorate one of your RPCs with ServiceCall4j capabilities, you will first have to make sure that the RPC is compliant with the `ServiceCall` interface provided by the library. If it does not, you can simply do so by creating a simple wrapper over it. The `ServiceCall` interface is the following:
 ```java
 public interface ServiceCall<REQUEST, RESPONSE> {
     RESPONSE call(REQUEST request);
