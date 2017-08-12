@@ -9,5 +9,5 @@ Duration timeoutThreshold = Duration.ofMillis(1000);
 executor = new ThreadPoolExecutor(100,100,0L,TimeUnit.MILLISECONDS,new LinkedBlockingQueue<>());
 ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(existingCall, callID)
                 .withTimeouts(timeoutThreshold, TimeUnit.MILLISECONDS, executor)
-                .build()
+                .build();
 ```
