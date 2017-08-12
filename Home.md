@@ -40,7 +40,7 @@ public class MyAdjustedHelloWorldCall implements ServiceCall<String, String> {
 
 ...
 
-ServiceCall<String, String> enhancedHelloWorldCall = new ServiceCallBuilder<>(new MyAdjustedHelloWorldCall(), "hello-world-call)
+ServiceCall<String, String> enhancedHelloWorldCall = new ServiceCallBuilder<>(new MyAdjustedHelloWorldCall(), "hello-world-call")
                 .withCircuitBreaker(15, 5, 3, 300)
                 .withCache(cache)
                 .withMonitoring((i, d) -> System.out.println("Duration: " + d.toMillis()))
