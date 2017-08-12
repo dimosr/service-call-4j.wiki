@@ -22,7 +22,7 @@ After you have created this component, you can enable all the monitoring capabil
 ```java
 ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(existingCall, callID)
                 .withMonitoring(metricsCollector)
-                .build()
+                .build();
 ```
 Note: the callID will be included in the final namespace of the metrics emitted, so that you can differentiate between different calls.
 
