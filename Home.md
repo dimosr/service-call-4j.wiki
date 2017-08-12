@@ -49,7 +49,7 @@ ServiceCall<String, String> enhancedHelloWorldCall = new ServiceCallBuilder<>(ne
                 .withRetrying(false, 2)
                 .build();
 ```
-You can find detailed information for each capability in the corresponding documentation page
+You can find detailed information for each capability in the documentation page for each feature.
 
 3. Now you are ready to perform your calls and every request will be processed by each intermediate capability automatically and transparently:
 ```java
