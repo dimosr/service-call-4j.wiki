@@ -14,7 +14,7 @@ Assuming you want a cache with 100 number of entries and a TTL of 150 millisecon
 ```java
 int cacheEntries = 100;
 int ttl = 150;
-ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(existingCall)
+ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(existingCall, callID)
                 .withCache(cacheEntries, ttl)
                 .build()
 ```
@@ -37,5 +37,4 @@ ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(e
                 .build()
 ```
 Note:
-- The callID is used for the  library to emit logs corresponding to this specific call.
 - All the operations on the cache are performed in a synchronous way. As a result, any latency imposed by your custom cache (e.g. if your cache is a distributed/remote one) will be added on top of the service's latency. If you want to avoid that, you can make sure that your cache's `put()` operation is asynchronous.
