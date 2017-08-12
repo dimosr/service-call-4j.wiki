@@ -32,8 +32,10 @@ If your cache does not already comply with this interface, you can simply create
 
 Then, you can enhance your existing call with your custom cache with the following lines of code:
 ```java
-ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(existingCall)
+ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(existingCall, callID)
                 .withCache(yourCache)
                 .build()
 ```
-Note all the operations on the cache are performed in a synchronous way. As a result, any latency imposed by your custom cache (e.g. if your cache is a distributed/remote one) will be added on top of the service's latency. If you want to avoid that, you can make sure that your cache's `put()` operation is asynchronous.
+Note:
+- The callID is used for the  library to emit logs corresponding to this specific call.
+- All the operations on the cache are performed in a synchronous way. As a result, any latency imposed by your custom cache (e.g. if your cache is a distributed/remote one) will be added on top of the service's latency. If you want to avoid that, you can make sure that your cache's `put()` operation is asynchronous.
