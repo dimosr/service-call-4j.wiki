@@ -18,7 +18,7 @@ int maxRetries = 3;
 boolean retryOnTimeout = true;
 ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(existingCall, callID)
                 .withRetrying(retryOnTimeout, maxRetries)
-                .build()
+                .build();
 ```
 
 If you want to use a different backoff policy, you can do it as well in the following way:
@@ -29,5 +29,5 @@ BackoffPolicy policy = BackoffPolicy.EXPONENTIAL_BACKOFF;
 Duration delay = Duration.ofMillis(250);
 ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(existingCall, callID)
                 .withRetrying(policy, delay, retryOnTimeout, maxRetries)
-                .build()
+                .build();
 ```
