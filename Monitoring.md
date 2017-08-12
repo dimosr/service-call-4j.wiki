@@ -1,5 +1,7 @@
 **ServiceCall4j** can also provide metrics around the capabilities provided by the library. As a result, you are able to monitor the operation of your calls, including for example how many times and for how much time a circuit breaker was open, how many retries are being performed, how many of the requests have been timed out or if there were any requests that were throttled.
 
+By enabling monitoring for ServiceCall4j, you enable latency monitoring of all requests made to the downstream system, while you also enable monitoring for all the enabled capabilities, as mentioned above.
+
 ## How to use
 There are multiple platforms/systems, where you can emit metrics. Some widely used are the following ones:
 * [AWS Cloudwatch](https://aws.amazon.com/cloudwatch)
