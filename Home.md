@@ -30,7 +30,7 @@ public interface ServiceCall<REQUEST, RESPONSE> {
 }
 ```
 
-2. After you have made your RPC compliant with this interface, you can use the `Builder` provided by the library to add the required capabilities on top of your RPC. For example:
+2. After you have made your RPC compliant with this interface, you can use the `Builder` provided by the library to add the required capabilities on top of your RPC. You also have to provide a callID, which will be appended in the emitted logs/metrics, so that you can differentiate between your various calls. For example:
 ```java
 public class MyAdjustedHelloWorldCall implements ServiceCall<String, String> {
 	String call(String input) {
@@ -40,7 +40,7 @@ public class MyAdjustedHelloWorldCall implements ServiceCall<String, String> {
 
 ...
 
-ServiceCall<String, String> enhancedHelloWorldCall = new ServiceCallBuilder<>(new MyAdjustedHelloWorldCall())
+ServiceCall<String, String> enhancedHelloWorldCall = new ServiceCallBuilder<>(new MyAdjustedHelloWorldCall(), "hello-world-call)
                 .withCircuitBreaker(15, 5, 3, 300)
                 .withCache(cache)
                 .withMonitoring((i, d) -> System.out.println("Duration: " + d.toMillis()))
