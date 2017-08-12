@@ -10,9 +10,7 @@
   * [[Throttling]]
   * [[Circuit Breaker]]
 
-*** 
-
-Misc
+***
 
 * Misc
   * [[Thread safety]]
