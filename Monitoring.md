@@ -36,6 +36,7 @@ Below you can find the metrics emitted for each of the capabilities provided by 
 |   Timeout     | ServiceCall.[CallID].Timeouts  | Number of timeouts performed|
 |   Throttling  |   ServiceCall.[CallID].Throttling    | Numer of throttled requests |
 | CircuitBreaker| ServiceCall.[CallID].CircuitBreaker.state.[state] | State of circuit breaker (OPEN,HALF_OPEN,CLOSED)|
+| ServiceCall   | ServiceCall.[CallID].latency   | Latency of response's latency (not including cached ones) |
 
 Note: ServiceCall4j does not attempt to emit metrics for the provided caching capabilities, because most of the available caching solutions provide metrics independently.
 
