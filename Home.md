@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wiki/dimosr/service-call-4j/images/logo.png" height="240" width="240">
+
 **ServiceCall4j** is a library, providing resiliency capabilities over RPCs (Remote Procedure Calls) in a declarative way. The resiliency capabilities provided by the library are the following:
 * Caching
 * Monitoring
