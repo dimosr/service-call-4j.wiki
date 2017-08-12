@@ -38,3 +38,6 @@ Below you can find the metrics emitted for each of the capabilities provided by 
 | CircuitBreaker| ServiceCall.[CallID].CircuitBreaker.state.[state] | State of circuit breaker (OPEN,HALF_OPEN,CLOSED)|
 
 Note: ServiceCall4j does not attempt to emit metrics for the provided caching capabilities, because most of the available caching solutions provide metrics independently.
+
+## Example
+A demo of using the monitoring capabilities of ServiceCall4j in combination with Graphite can be found in this [repo](https://github.com/dimosr/service-call4j-demo).
