@@ -9,3 +9,11 @@
   * [[Timeouts]]
   * [[Throttling]]
   * [[Circuit Breaker]]
+
+*** 
+
+Misc
+
+* Misc
+  * [[Thread safety]]
+  * [[Logging]]
