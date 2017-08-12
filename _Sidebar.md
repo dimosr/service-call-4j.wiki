@@ -15,3 +15,4 @@
 * Misc
   * [[Thread safety]]
   * [[Logging]]
+  * [[Combining features]]
