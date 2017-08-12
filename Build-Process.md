@@ -27,6 +27,6 @@ Update version, release in maven Central and reset version to SNAPSHOT
 ```
 mvn versions:set -DnewVersion=<MAJOR>.<MINOR>.<PATCH>
 mvn clean deploy -P release
-mvn versions:set -DnewVersion=<MAJOR>.<MINOR>.<PATCH>-SNAPSHOT
+mvn versions:set -DnewVersion=<MAJOR>.<MINOR+1>.<PATCH>-SNAPSHOT
 ```
 
