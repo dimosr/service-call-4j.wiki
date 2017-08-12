@@ -16,7 +16,7 @@ int cacheEntries = 100;
 int ttl = 150;
 ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(existingCall, callID)
                 .withCache(cacheEntries, ttl)
-                .build()
+                .build();
 ```
 Note that this solution uses a plain Guava cache, without any loader.
 
@@ -34,7 +34,7 @@ Then, you can enhance your existing call with your custom cache with the followi
 ```java
 ServiceCall<RequestType, ResponseType> enhancedCall = new ServiceCallBuilder<>(existingCall, callID)
                 .withCache(yourCache)
-                .build()
+                .build();
 ```
 Note:
 - All the operations on the cache are performed in a synchronous way. As a result, any latency imposed by your custom cache (e.g. if your cache is a distributed/remote one) will be added on top of the service's latency. If you want to avoid that, you can make sure that your cache's `put()` operation is asynchronous.
