@@ -16,3 +16,9 @@
   * [[Thread safety]]
   * [[Logging]]
   * [[Combining features]]
+
+***
+
+* Contributing
+  * [[Build Process]]
+  * [[Contributing]]
