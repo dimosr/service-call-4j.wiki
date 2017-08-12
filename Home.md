@@ -55,11 +55,3 @@ You can find detailed information for each capability in the documentation page 
 ```java
 String response = enhancedHelloWorldCall.call("World");
 ```
-
-# Build
-This project operates under a CI (Continuous Integration) process.
-You can find more information about how to build the project in the corresponding documentation page.
-
-# Contributing
-Contributions of any form are really welcome!
-For more information on what you could contribute and the approval process, check the corresponding documentation page.
