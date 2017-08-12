@@ -16,12 +16,12 @@ ServiceCall4j is published through Maven Central and is available as a Maven/Gra
 <dependency>
     <groupId>com.github.dimosr</groupId>
     <artifactId>ServiceCall4j</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 * Gradle
 ```
-compile 'com.github.dimosr:ServiceCall4j:1.0.0'
+compile 'com.github.dimosr:ServiceCall4j:1.1.0'
 ```
 
 # Getting Started
