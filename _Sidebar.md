@@ -16,6 +16,7 @@
   * [[Thread safety]]
   * [[Logging]]
   * [[Combining features]]
+  * [[FAQ]]
 
 ***
 
