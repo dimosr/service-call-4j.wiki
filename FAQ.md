@@ -1,0 +1,10 @@
+**What's the difference between this library and Hystrix ?**
+
+The design philosophy behind this library is a bit different to Hystrix's one. More specifically:
+-  It provides a declarative way of use, thus allowing an opaque use, where you don't have to care about the library at use. You just build the `serviceCall` once during you dependency injection and then the library is not visible at all in your main codebase. That's what the library "aspires" to do; provide capabilities without getting in your way.
+-  It provides a slightly different API, favouring method invocation over instance creation. By not forcing you to create a new instance of your call every time and using a method call, it allows for easier unit testing.
+-  It provides a much more limited set of features currently. This can definitely be seen as a disadvantage, but it can also be regarded as an advantage for people that might only need core functionality and want to avoid the overhead of understanding all the functionality of Hystrix. In general, our general philosophy is that this library should provide the must needed functionalities provided and that each provided feature should be easy to understand and use by developers, without the need of extensive documentation and examples. That said, we are always open to requests of new features and discussion around the best way to integrate them in the library
+
+**Is this library production-ready ?**
+
+At the current stage of development, this library has not be throroughly stress tested. As a result, we cannot guarantee that it's safe to use in critical production loads. It's in our future plans to perform extensive stress testing to make sure that the library operates as efficiently as possible and eliminate any bottlenecks. Needless to say, any contributions on this fields are very welcome!
