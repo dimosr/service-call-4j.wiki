@@ -16,10 +16,13 @@
   * [[Thread safety]]
   * [[Logging]]
   * [[Combining features]]
-  * [[FAQ]]
 
 ***
 
 * Contributing
   * [[Build Process]]
   * [[Contributing]]
+
+*** 
+
+* [[FAQ]]
